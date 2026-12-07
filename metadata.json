@@ -1,0 +1,6 @@
+{
+  "name": "The Dutchman's Street — Matara, Sri Lanka",
+  "description": "Heritage colonial courtyard dining, coastal Sri Lankan flavours, interactive menu, gallery, and table reservations in historic Matara, Sri Lanka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

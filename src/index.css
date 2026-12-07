@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --color-on-error-container: #93000a;
+  --color-error-container: #ffdad6;
+  --color-on-surface-variant: #414844;
+  --color-secondary: #755a2a;
+  --color-on-primary-fixed-variant: #2c4d3e;
+  --color-surface-container-highest: #e5e2e1;
+  --color-on-primary: #ffffff;
+  --color-on-secondary-container: #775d2d;
+  --color-background: #fcf9f8;
+  --color-on-secondary-fixed: #271900;
+  --color-surface-tint: #446555;
+  --color-primary: #012317;
+  --color-primary-fixed: #c6ebd6;
+  --color-secondary-fixed-dim: #e5c188;
+  --color-surface-dim: #dcd9d9;
+  --color-surface-variant: #e5e2e1;
+  --color-on-error: #ffffff;
+  --color-on-tertiary-fixed-variant: #723520;
+  --color-secondary-fixed: #ffdea9;
+  --color-secondary-container: #fcd89c;
+  --color-surface-bright: #fcf9f8;
+  --color-inverse-primary: #aacfbb;
+  --color-surface-container-low: #f6f3f2;
+  --color-on-surface: #1b1b1b;
+  --color-tertiary: #3c0e00;
+  --color-outline: #727974;
+  --color-on-secondary-fixed-variant: #5b4315;
+  --color-on-tertiary: #ffffff;
+  --color-primary-fixed-dim: #aacfbb;
+  --color-on-primary-container: #80a391;
+  --color-inverse-on-surface: #f3f0ef;
+  --color-inverse-surface: #313030;
+  --color-on-primary-fixed: #002115;
+  --color-on-tertiary-container: #d6876b;
+  --color-error: #ba1a1a;
+  --color-primary-container: #18392b;
+  --color-on-tertiary-fixed: #390c00;
+  --color-on-background: #1b1b1b;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container: #f0eded;
+  --color-on-secondary: #ffffff;
+  --color-tertiary-fixed: #ffdbcf;
+  --color-tertiary-fixed-dim: #ffb59c;
+  --color-surface-container-high: #eae7e7;
+  --color-outline-variant: #c1c8c2;
+  --color-surface: #fcf9f8;
+  --color-tertiary-container: #58220e;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

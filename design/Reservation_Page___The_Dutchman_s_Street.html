@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Book a Table — The Dutchman's Street, Matara</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Playfair+Display:ital,wght@0,500;0,600;1,500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-error-container": "#93000a",
+            "error-container": "#ffdad6",
+            "on-surface-variant": "#414844",
+            "secondary": "#755a2a",
+            "on-primary-fixed-variant": "#2c4d3e",
+            "surface-container-highest": "#e5e2e1",
+            "on-primary": "#ffffff",
+            "on-secondary-container": "#775d2d",
+            "background": "#fcf9f8",
+            "on-secondary-fixed": "#271900",
+            "surface-tint": "#446555",
+            "primary": "#012317",
+            "primary-fixed": "#c6ebd6",
+            "secondary-fixed-dim": "#e5c188",
+            "surface-dim": "#dcd9d9",
+            "surface-variant": "#e5e2e1",
+            "on-error": "#ffffff",
+            "on-tertiary-fixed-variant": "#723520",
+            "secondary-fixed": "#ffdea9",
+            "secondary-container": "#fcd89c",
+            "surface-bright": "#fcf9f8",
+            "inverse-primary": "#aacfbb",
+            "surface-container-low": "#f6f3f2",
+            "on-surface": "#1b1b1b",
+            "tertiary": "#3c0e00",
+            "outline": "#727974",
+            "on-secondary-fixed-variant": "#5b4315",
+            "on-tertiary": "#ffffff",
+            "primary-fixed-dim": "#aacfbb",
+            "on-primary-container": "#80a391",
+            "inverse-on-surface": "#f3f0ef",
+            "inverse-surface": "#313030",
+            "on-primary-fixed": "#002115",
+            "on-tertiary-container": "#d6876b",
+            "error": "#ba1a1a",
+            "primary-container": "#18392b",
+            "on-tertiary-fixed": "#390c00",
+            "on-background": "#1b1b1b",
+            "surface-container-lowest": "#ffffff",
+            "surface-container": "#f0eded",
+            "on-secondary": "#ffffff",
+            "tertiary-fixed": "#ffdbcf",
+            "tertiary-fixed-dim": "#ffb59c",
+            "surface-container-high": "#eae7e7",
+            "outline-variant": "#c1c8c2",
+            "surface": "#fcf9f8",
+            "tertiary-container": "#58220e"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-xl": "4rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "gutter": "1.5rem",
+            "margin": "2rem",
+            "space-lg": "2rem"
+          },
+          "fontFamily": {
+            "body-lg": ["Inter"],
+            "label-md": ["Inter"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "label-sm": ["Inter"],
+            "display-lg-mobile": ["Playfair Display"],
+            "headline-lg": ["Playfair Display"],
+            "body-sm": ["Inter"],
+            "body-md": ["Inter"],
+            "title-lg": ["Inter"],
+            "label-lg": ["Inter"],
+            "display-lg": ["Playfair Display"],
+            "headline-md": ["Playfair Display"],
+            "headline-sm": ["Playfair Display"]
+          },
+          "fontSize": {
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "500" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "body-sm": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "fontWeight": "500" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-background text-on-background font-body-md text-body-md antialiased selection:bg-secondary-container selection:text-on-secondary-fixed">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 w-full bg-surface dark:bg-primary">
+<div class="w-full max-w-7xl mx-auto px-4 md:px-16 flex justify-between items-center py-4">
+<a class="flex items-center gap-3 focus:outline-none" href="#">
+<img alt="The Dutchman's Street Logo" class="h-10 w-auto object-contain rounded-sm" src="https://lh3.googleusercontent.com/aida/ALJJyrDjs5Av2CA6QkUbDmMzf1Tci-GgO0yOOqCd_eX8yEUUmfM3n4WHYBoWkvSwYyck1AVpYs_WDHmfb1h69SlN1I9_NvCMbpCAqL6ENfhTWIy1vmk5j_X6QcbE79d1WvOWNN24IUxbXkCQB2uK4kXrZQ0jqdgZqDtLJiefOc1G3GH377tJ_PVcNbimXGsQTiIFMsWmMPyLH2VCKffPx3JuVTtDLL6MTPOSTP0A86-Mwb6M_g"/>
+<span class="hidden sm:inline font-headline-sm text-headline-sm text-primary dark:text-on-primary font-bold tracking-tight">The Dutchman's Street</span>
+</a>
+<nav aria-label="Primary Navigation" class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant dark:text-primary-fixed-dim font-label-lg text-label-lg hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Home</a>
+<a class="text-on-surface-variant dark:text-primary-fixed-dim font-label-lg text-label-lg hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Our Story</a>
+<a class="text-on-surface-variant dark:text-primary-fixed-dim font-label-lg text-label-lg hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Menu</a>
+<a class="text-on-surface-variant dark:text-primary-fixed-dim font-label-lg text-label-lg hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Gallery</a>
+<a class="text-on-surface-variant dark:text-primary-fixed-dim font-label-lg text-label-lg hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Reviews</a>
+<a class="text-on-surface-variant dark:text-primary-fixed-dim font-label-lg text-label-lg hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Contact</a>
+</nav>
+<div class="flex items-center gap-3">
+<a class="inline-flex items-center gap-2 bg-primary-container text-on-primary px-5 py-2.5 rounded-lg font-label-lg text-label-lg border border-secondary-fixed-dim transition-all duration-200 active:scale-95" href="#reservation-form">
+<span>Book a Table</span>
+</a>
+<button aria-expanded="false" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-primary hover:bg-surface-container-low focus:outline-none" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Navigation Drawer -->
+<div class="hidden md:hidden bg-surface-container-lowest border-t border-outline-variant px-4 py-4 space-y-3" id="mobile-menu">
+<a class="block py-2 text-on-surface-variant font-label-lg text-label-lg" href="#">Home</a>
+<a class="block py-2 text-on-surface-variant font-label-lg text-label-lg" href="#">Our Story</a>
+<a class="block py-2 text-on-surface-variant font-label-lg text-label-lg" href="#">Menu</a>
+<a class="block py-2 text-on-surface-variant font-label-lg text-label-lg" href="#">Gallery</a>
+<a class="block py-2 text-on-surface-variant font-label-lg text-label-lg" href="#">Reviews</a>
+<a class="block py-2 text-on-surface-variant font-label-lg text-label-lg" href="#">Contact</a>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="bg-primary-container text-on-primary py-14 md:py-20 border-b border-secondary-fixed-dim/30">
+<div class="w-full max-w-7xl mx-auto px-4 md:px-16">
+<div class="max-w-3xl">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-lg border border-secondary-fixed-dim/40 bg-primary/40 text-secondary-fixed-dim font-label-md text-label-md mb-5">
+<span class="material-symbols-outlined text-base">restaurant</span>
+<span>MATARA, SRI LANKA</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-primary mb-4">
+          Reserve Your Perfect Moment
+        </h1>
+<p class="font-body-lg text-body-lg text-primary-fixed-dim max-w-2xl">
+          Experience coastal twilight dining beneath wrought-iron lanterns and swaying palms in our historic Matara courtyard.
+        </p>
+</div>
+</div>
+</section>
+<!-- Main Reservation Two-Column Section -->
+<main class="w-full max-w-7xl mx-auto px-4 md:px-16 py-12 md:py-16" id="reservation-form">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+<!-- Left Column: Reservation Form -->
+<div class="lg:col-span-7 bg-surface-container-lowest border border-outline-variant rounded-lg p-6 md:p-10">
+<div class="border-b border-outline-variant pb-6 mb-8">
+<h2 class="font-headline-md text-headline-md text-primary mb-2">Table Reservation Request</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Complete the details below to request your preferred dining time. Our team will reach out to confirm availability.
+          </p>
+</div>
+<!-- Interactive Confirmation Banner (Hidden by default) -->
+<div aria-live="polite" class="hidden mb-8 p-5 rounded-lg bg-primary-fixed/40 border border-primary-container text-primary" id="confirmation-banner" role="status">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary-container mt-0.5">mark_email_read</span>
+<div class="flex-1">
+<p class="font-title-lg text-title-lg text-primary mb-1">Reservation Request Received — Our team will confirm your table shortly</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="confirmation-summary"></p>
+</div>
+<button aria-label="Dismiss notification" class="text-on-surface-variant hover:text-primary p-1" id="dismiss-banner" type="button">
+<span class="material-symbols-outlined text-lg">close</span>
+</button>
+</div>
+</div>
+<form class="space-y-6" id="booking-form" novalidate="">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="full-name">Full Name *</label>
+<input class="w-full bg-surface-bright border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface placeholder:text-outline focus:border-primary-container focus:ring-1 focus:ring-primary-container focus:outline-none transition-colors" id="full-name" name="fullName" placeholder="e.g. Kasun Perera" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="email">Email Address *</label>
+<input class="w-full bg-surface-bright border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface placeholder:text-outline focus:border-primary-container focus:ring-1 focus:ring-primary-container focus:outline-none transition-colors" id="email" name="email" placeholder="kasun@example.com" required="" type="email"/>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="phone">Phone Number *</label>
+<input class="w-full bg-surface-bright border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface placeholder:text-outline focus:border-primary-container focus:ring-1 focus:ring-primary-container focus:outline-none transition-colors" id="phone" name="phone" placeholder="+94 77 123 4567" required="" type="tel"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="guests">Number of Guests *</label>
+<select class="w-full bg-surface-bright border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface focus:border-primary-container focus:ring-1 focus:ring-primary-container focus:outline-none transition-colors" id="guests" name="guests" required="">
+<option value="1 Guest">1 Guest</option>
+<option selected="" value="2 Guests">2 Guests</option>
+<option value="3 Guests">3 Guests</option>
+<option value="4 Guests">4 Guests</option>
+<option value="5 Guests">5 Guests</option>
+<option value="6 Guests">6 Guests</option>
+<option value="7+ Guests (Group)">7+ Guests (Group)</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="res-date">Reservation Date *</label>
+<input class="w-full bg-surface-bright border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface focus:border-primary-container focus:ring-1 focus:ring-primary-container focus:outline-none transition-colors" id="res-date" name="date" required="" type="date"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="res-time">Preferred Time *</label>
+<select class="w-full bg-surface-bright border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface focus:border-primary-container focus:ring-1 focus:ring-primary-container focus:outline-none transition-colors" id="res-time" name="time" required="">
+<option value="11:30 AM">11:30 AM</option>
+<option value="12:30 PM">12:30 PM</option>
+<option value="1:30 PM">1:30 PM</option>
+<option value="5:30 PM">5:30 PM</option>
+<option value="6:30 PM">6:30 PM</option>
+<option selected="" value="7:30 PM">7:30 PM</option>
+<option value="8:30 PM">8:30 PM</option>
+<option value="9:00 PM">9:00 PM</option>
+</select>
+</div>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-2" for="special-requests">Special Requests</label>
+<textarea class="w-full bg-surface-bright border border-outline-variant rounded-lg px-4 py-3 font-body-md text-body-md text-on-surface placeholder:text-outline focus:border-primary-container focus:ring-1 focus:ring-primary-container focus:outline-none transition-colors" id="special-requests" name="requests" placeholder="Dietary preferences, courtyard seating, anniversary celebration..." rows="3"></textarea>
+</div>
+<div class="pt-2 flex flex-col sm:flex-row gap-4">
+<button class="flex-1 inline-flex items-center justify-center gap-2 bg-primary-container text-on-primary px-6 py-3.5 rounded-lg font-label-lg text-label-lg border border-primary-container hover:bg-primary hover:border-secondary-fixed-dim transition-all duration-200 active:scale-95" type="submit">
+<span class="material-symbols-outlined text-lg">event_available</span>
+<span>Request a Reservation</span>
+</button>
+<a class="inline-flex items-center justify-center gap-2 bg-transparent text-primary-container px-6 py-3.5 rounded-lg font-label-lg text-label-lg border border-primary-container hover:bg-surface-container-low transition-all duration-200 active:scale-95" href="tel:+94412236555">
+<span class="material-symbols-outlined text-lg">call</span>
+<span>Call to Book</span>
+</a>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+            Prefer to speak with our host? Call us directly at <a class="text-secondary font-medium hover:underline" href="tel:+94412236555">+94 41 223 6555</a>.
+          </p>
+</form>
+</div>
+<!-- Right Column: Opening Hours, Live Status & Atmosphere Preview -->
+<aside class="lg:col-span-5 space-y-8">
+<!-- Opening Hours & Live Sri Lanka Status Card -->
+<div class="bg-surface-container-low border border-outline-variant rounded-lg p-6 md:p-8">
+<div class="flex items-center justify-between gap-4 border-b border-outline-variant pb-4 mb-6">
+<h3 class="font-headline-sm text-headline-sm text-primary">Opening Hours</h3>
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg border font-label-sm text-label-sm" id="status-badge">
+<span class="w-2 h-2 rounded-full" id="status-dot"></span>
+<span id="status-text">Checking...</span>
+</span>
+</div>
+<dl class="divide-y divide-outline-variant/60 font-body-md text-body-md">
+<div class="py-3 flex justify-between items-center">
+<dt class="text-on-surface font-medium">Mon – Thu</dt>
+<dd class="text-on-surface-variant">11:00 AM – 9:30 PM</dd>
+</div>
+<div class="py-3 flex justify-between items-center">
+<dt class="text-on-surface font-medium">Friday</dt>
+<dd class="text-on-surface-variant">11:00 AM – 10:00 PM</dd>
+</div>
+<div class="py-3 flex justify-between items-center">
+<dt class="text-on-surface font-medium">Sat – Sun</dt>
+<dd class="text-on-surface-variant">10:00 AM – 10:00 PM</dd>
+</div>
+</dl>
+<p class="mt-4 pt-3 border-t border-outline-variant/60 font-body-sm text-body-sm text-on-surface-variant flex items-center gap-2" id="sl-time-note">
+<span class="material-symbols-outlined text-base text-secondary">schedule</span>
+<span>Sri Lanka Local Time (Matara)</span>
+</p>
+</div>
+<!-- Atmosphere Preview Card -->
+<div class="bg-surface-container-lowest border border-outline-variant rounded-lg overflow-hidden">
+<div class="aspect-[4/3] w-full overflow-hidden bg-surface-container">
+<img alt="Evening courtyard dining atmosphere at The Dutchman's Street" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnMMCwIg9QdnoEYedgQ1Khs6QEnd4iQ29JW15DzGyH5q1fLZj3KMjmElmPddhTvv1ApJNp_23RzC9TtUW3bnS1Vce6yRBrnMKfKAL4eECxSlDdq7nOCCGhJL0HKjXqrFfHskTyf5UghDe00uLSPMQ-qedx4vvJAlvnNMjSv5d9V8frRFpzXDKJUlgw-8_xO_RvaObUi6RuCIbYQPlQB6mJsROIbeI_Mkhg3sKaiVvkMKh_N_0x4SbSSw"/>
+</div>
+<div class="p-6">
+<span class="font-label-md text-label-md text-secondary block mb-1">COURTYARD &amp; VERANDA</span>
+<h4 class="font-headline-sm text-headline-sm text-primary mb-2">Coastal Twilight Dining</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+              Set along cobblestone pathways and warm string lights, our open-air courtyard welcomes intimate dinners and celebratory gatherings alike.
+            </p>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="bg-primary-container dark:bg-primary text-on-primary dark:text-on-primary border-t border-outline-variant dark:border-on-primary-fixed-variant">
+<div class="w-full max-w-7xl mx-auto px-4 md:px-16 py-12 flex flex-col gap-8">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-6">
+<div class="flex items-center gap-4">
+<img alt="The Dutchman's Street Logo" class="h-12 w-auto object-contain rounded-sm bg-surface p-1" src="https://lh3.googleusercontent.com/aida/ALJJyrDjs5Av2CA6QkUbDmMzf1Tci-GgO0yOOqCd_eX8yEUUmfM3n4WHYBoWkvSwYyck1AVpYs_WDHmfb1h69SlN1I9_NvCMbpCAqL6ENfhTWIy1vmk5j_X6QcbE79d1WvOWNN24IUxbXkCQB2uK4kXrZQ0jqdgZqDtLJiefOc1G3GH377tJ_PVcNbimXGsQTiIFMsWmMPyLH2VCKffPx3JuVTtDLL6MTPOSTP0A86-Mwb6M_g"/>
+<div>
+<p class="font-headline-md text-headline-md text-on-primary dark:text-on-primary">The Dutchman's Street</p>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim">Matara, Sri Lanka • +94 41 223 6555</p>
+</div>
+</div>
+<nav aria-label="Footer Navigation" class="flex flex-wrap gap-x-6 gap-y-2">
+<a class="text-primary-fixed-dim dark:text-primary-fixed-dim font-body-sm text-body-sm hover:text-secondary-fixed dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Home</a>
+<a class="text-primary-fixed-dim dark:text-primary-fixed-dim font-body-sm text-body-sm hover:text-secondary-fixed dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Our Story</a>
+<a class="text-primary-fixed-dim dark:text-primary-fixed-dim font-body-sm text-body-sm hover:text-secondary-fixed dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Menu</a>
+<a class="text-primary-fixed-dim dark:text-primary-fixed-dim font-body-sm text-body-sm hover:text-secondary-fixed dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Gallery</a>
+<a class="text-primary-fixed-dim dark:text-primary-fixed-dim font-body-sm text-body-sm hover:text-secondary-fixed dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Reviews</a>
+<a class="text-primary-fixed-dim dark:text-primary-fixed-dim font-body-sm text-body-sm hover:text-secondary-fixed dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Contact</a>
+<a class="text-primary-fixed-dim dark:text-primary-fixed-dim font-body-sm text-body-sm hover:text-secondary-fixed dark:hover:text-secondary-fixed-dim transition-colors duration-200" href="#">Privacy Policy</a>
+</nav>
+</div>
+<div class="pt-6 border-t border-on-primary-fixed-variant/40 flex flex-col sm:flex-row justify-between items-center gap-4">
+<p class="font-body-sm text-body-sm text-primary-fixed-dim">Copyright © 2026 The Dutchman's Street. All Rights Reserved.</p>
+</div>
+</div>
+</footer>
+<script>
+    (function () {
+      // Mobile menu toggle
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', function () {
+          const isHidden = mobileMenu.classList.contains('hidden');
+          mobileMenu.classList.toggle('hidden');
+          mobileBtn.setAttribute('aria-expanded', String(isHidden));
+        });
+      }
+
+      // Set minimum date to today
+      const dateInput = document.getElementById('res-date');
+      if (dateInput) {
+        const today = new Date();
+        const yyyy = today.getFullYear();
+        const mm = String(today.getMonth() + 1).padStart(2, '0');
+        const dd = String(today.getDate()).padStart(2, '0');
+        const formattedToday = `${yyyy}-${mm}-${dd}`;
+        dateInput.min = formattedToday;
+        dateInput.value = formattedToday;
+      }
+
+      // Sri Lanka Local Time (Asia/Colombo) Open/Closed Status
+      function updateSriLankaStatus() {
+        const badge = document.getElementById('status-badge');
+        const dot = document.getElementById('status-dot');
+        const text = document.getElementById('status-text');
+        const timeNote = document.getElementById('sl-time-note');
+        if (!badge || !dot || !text) return;
+
+        const now = new Date();
+        const slString = now.toLocaleString('en-US', { timeZone: 'Asia/Colombo' });
+        const slDate = new Date(slString);
+        const day = slDate.getDay(); // 0 = Sun, 1 = Mon ... 6 = Sat
+        const minutes = slDate.getHours() * 60 + slDate.getMinutes();
+
+        let openMinutes = 11 * 60; // 11:00 AM
+        let closeMinutes = 21 * 60 + 30; // 9:30 PM
+
+        if (day === 5) {
+          // Friday: 11:00 AM - 10:00 PM
+          openMinutes = 11 * 60;
+          closeMinutes = 22 * 60;
+        } else if (day === 0 || day === 6) {
+          // Sat - Sun: 10:00 AM - 10:00 PM
+          openMinutes = 10 * 60;
+          closeMinutes = 22 * 60;
+        }
+
+        const isOpen = minutes >= openMinutes && minutes < closeMinutes;
+
+        if (isOpen) {
+          badge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-lg border border-primary-container/30 bg-primary-fixed/50 text-primary font-label-sm text-label-sm';
+          dot.className = 'w-2 h-2 rounded-full bg-primary-container';
+          text.textContent = 'Open Now';
+        } else {
+          badge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-lg border border-on-tertiary-fixed-variant/30 bg-tertiary-fixed/50 text-on-tertiary-fixed-variant font-label-sm text-label-sm';
+          dot.className = 'w-2 h-2 rounded-full bg-on-tertiary-fixed-variant';
+          text.textContent = 'Closed Now';
+        }
+
+        if (timeNote) {
+          const formattedTime = slDate.toLocaleTimeString('en-US', {
+            hour: 'numeric',
+            minute: '2-digit',
+            hour12: true
+          });
+          timeNote.innerHTML = `<span class="material-symbols-outlined text-base text-secondary">schedule</span><span>Sri Lanka Time: ${formattedTime}</span>`;
+        }
+      }
+
+      updateSriLankaStatus();
+      setInterval(updateSriLankaStatus, 60000);
+
+      // Form Submission & Confirmation Banner
+      const form = document.getElementById('booking-form');
+      const banner = document.getElementById('confirmation-banner');
+      const summary = document.getElementById('confirmation-summary');
+      const dismissBtn = document.getElementById('dismiss-banner');
+
+      if (form && banner && summary) {
+        form.addEventListener('submit', function (e) {
+          e.preventDefault();
+          if (!form.checkValidity()) {
+            form.reportValidity();
+            return;
+          }
+
+          const name = document.getElementById('full-name').value.trim();
+          const guests = document.getElementById('guests').value;
+          const date = document.getElementById('res-date').value;
+          const time = document.getElementById('res-time').value;
+
+          summary.textContent = `Thank you, ${name}. We have noted your request for ${guests} on ${date} at ${time}.`;
+          banner.classList.remove('hidden');
+          banner.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        });
+      }
+
+      if (dismissBtn && banner) {
+        dismissBtn.addEventListener('click', function () {
+          banner.classList.add('hidden');
+        });
+      }
+    })();
+  </script>
+</body></html>

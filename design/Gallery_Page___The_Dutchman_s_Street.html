@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+
+<html class="light scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Gallery | The Dutchman's Street — Matara, Sri Lanka</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-error-container": "#93000a",
+            "error-container": "#ffdad6",
+            "on-surface-variant": "#414844",
+            "secondary": "#755a2a",
+            "on-primary-fixed-variant": "#2c4d3e",
+            "surface-container-highest": "#e5e2e1",
+            "on-primary": "#ffffff",
+            "on-secondary-container": "#775d2d",
+            "background": "#fcf9f8",
+            "on-secondary-fixed": "#271900",
+            "surface-tint": "#446555",
+            "primary": "#012317",
+            "primary-fixed": "#c6ebd6",
+            "secondary-fixed-dim": "#e5c188",
+            "surface-dim": "#dcd9d9",
+            "surface-variant": "#e5e2e1",
+            "on-error": "#ffffff",
+            "on-tertiary-fixed-variant": "#723520",
+            "secondary-fixed": "#ffdea9",
+            "secondary-container": "#fcd89c",
+            "surface-bright": "#fcf9f8",
+            "inverse-primary": "#aacfbb",
+            "surface-container-low": "#f6f3f2",
+            "on-surface": "#1b1b1b",
+            "tertiary": "#3c0e00",
+            "outline": "#727974",
+            "on-secondary-fixed-variant": "#5b4315",
+            "on-tertiary": "#ffffff",
+            "primary-fixed-dim": "#aacfbb",
+            "on-primary-container": "#80a391",
+            "inverse-on-surface": "#f3f0ef",
+            "inverse-surface": "#313030",
+            "on-primary-fixed": "#002115",
+            "on-tertiary-container": "#d6876b",
+            "error": "#ba1a1a",
+            "primary-container": "#18392b",
+            "on-tertiary-fixed": "#390c00",
+            "on-background": "#1b1b1b",
+            "surface-container-lowest": "#ffffff",
+            "surface-container": "#f0eded",
+            "on-secondary": "#ffffff",
+            "tertiary-fixed": "#ffdbcf",
+            "tertiary-fixed-dim": "#ffb59c",
+            "surface-container-high": "#eae7e7",
+            "outline-variant": "#c1c8c2",
+            "surface": "#fcf9f8",
+            "tertiary-container": "#58220e"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-xl": "4rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "gutter": "1.5rem",
+            "margin": "2rem",
+            "space-lg": "2rem"
+          },
+          "fontFamily": {
+            "body-lg": ["Inter"],
+            "label-md": ["Inter"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "label-sm": ["Inter"],
+            "display-lg-mobile": ["Playfair Display"],
+            "headline-lg": ["Playfair Display"],
+            "body-sm": ["Inter"],
+            "body-md": ["Inter"],
+            "title-lg": ["Inter"],
+            "label-lg": ["Inter"],
+            "display-lg": ["Playfair Display"],
+            "headline-md": ["Playfair Display"],
+            "headline-sm": ["Playfair Display"]
+          },
+          "fontSize": {
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "500" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "body-sm": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "fontWeight": "500" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+    .masonry-grid {
+      column-count: 1;
+      column-gap: 1.5rem;
+    }
+    @media (min-width: 768px) {
+      .masonry-grid {
+        column-count: 2;
+      }
+    }
+    @media (min-width: 1024px) {
+      .masonry-grid {
+        column-count: 3;
+      }
+    }
+    .masonry-item {
+      break-inside: avoid;
+      margin-bottom: 1.5rem;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-secondary-container selection:text-on-secondary-fixed">
+<!-- TopNavBar -->
+<header class="sticky top-0 z-50 bg-surface/95 backdrop-blur-sm shadow-sm">
+<nav class="w-full max-w-7xl mx-auto px-4 md:px-16 flex justify-between items-center py-4">
+<a class="flex items-center gap-3 group" href="#">
+<img alt="The Dutchman's Street Logo" class="h-10 w-auto object-contain rounded" src="https://lh3.googleusercontent.com/aida/ALJJyrDjs5Av2CA6QkUbDmMzf1Tci-GgO0yOOqCd_eX8yEUUmfM3n4WHYBoWkvSwYyck1AVpYs_WDHmfb1h69SlN1I9_NvCMbpCAqL6ENfhTWIy1vmk5j_X6QcbE79d1WvOWNN24IUxbXkCQB2uK4kXrZQ0jqdgZqDtLJiefOc1G3GH377tJ_PVcNbimXGsQTiIFMsWmMPyLH2VCKffPx3JuVTtDLL6MTPOSTP0A86-Mwb6M_g"/>
+</a>
+<!-- Desktop Navigation -->
+<div class="hidden md:flex items-center gap-8">
+<a class="text-on-surface-variant dark:text-primary-fixed-dim font-label-lg text-label-lg hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Home</a>
+<a class="text-on-surface-variant dark:text-primary-fixed-dim font-label-lg text-label-lg hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Our Story</a>
+<a class="text-on-surface-variant dark:text-primary-fixed-dim font-label-lg text-label-lg hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Menu</a>
+<a class="text-primary dark:text-secondary-fixed-dim border-b-2 border-secondary dark:border-secondary-fixed-dim pb-1 font-label-lg text-label-lg" href="#">Gallery</a>
+<a class="text-on-surface-variant dark:text-primary-fixed-dim font-label-lg text-label-lg hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Reviews</a>
+<a class="text-on-surface-variant dark:text-primary-fixed-dim font-label-lg text-label-lg hover:text-secondary dark:hover:text-secondary-fixed transition-colors duration-200" href="#">Contact</a>
+</div>
+<div class="flex items-center gap-3">
+<a class="hidden sm:inline-flex items-center justify-center bg-primary-container text-on-primary font-label-lg text-label-lg px-6 py-3 rounded-lg hover:bg-primary hover:border-secondary-fixed-dim border border-transparent transition-all duration-200 active:scale-95" href="#reserve">
+          Book a Table
+        </a>
+<button aria-label="Toggle Menu" class="md:hidden p-2 text-primary rounded-lg hover:bg-surface-container-low transition-colors" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<!-- Mobile Navigation Drawer -->
+<div class="hidden md:hidden bg-surface-container-low px-4 py-6 space-y-4 shadow-md" id="mobile-menu">
+<div class="flex flex-col space-y-3">
+<a class="text-on-surface-variant font-label-lg text-label-lg py-2" href="#">Home</a>
+<a class="text-on-surface-variant font-label-lg text-label-lg py-2" href="#">Our Story</a>
+<a class="text-on-surface-variant font-label-lg text-label-lg py-2" href="#">Menu</a>
+<a class="text-primary font-label-lg text-label-lg py-2 border-l-2 border-secondary pl-3" href="#">Gallery</a>
+<a class="text-on-surface-variant font-label-lg text-label-lg py-2" href="#">Reviews</a>
+<a class="text-on-surface-variant font-label-lg text-label-lg py-2" href="#">Contact</a>
+</div>
+<a class="w-full inline-flex items-center justify-center bg-primary-container text-on-primary font-label-lg text-label-lg px-6 py-3 rounded-lg" href="#reserve">
+        Book a Table
+      </a>
+</div>
+</header>
+<main class="w-full max-w-7xl mx-auto px-4 md:px-16 py-12 md:py-16">
+<!-- Page Header -->
+<section class="max-w-3xl mb-12">
+<p class="font-label-md text-label-md text-secondary mb-3">MOMENTS AT THE DUTCHMAN'S STREET</p>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-primary mb-5">
+        A Glimpse Into Our World
+      </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+        From sunlit Dutch colonial brick facades and wrought-iron streetlamps to twilight gatherings by the Indian Ocean, explore the spaces that define our Matara courtyard.
+      </p>
+</section>
+<!-- Filter Tabs -->
+<section class="mb-10 border-b border-outline-variant/40 pb-4">
+<div aria-label="Gallery Categories" class="flex flex-wrap items-center gap-2 md:gap-3" id="filter-tabs" role="tablist">
+<button class="filter-tab active bg-primary-container text-on-primary font-label-lg text-label-lg px-4 py-2 rounded-lg transition-all duration-200" data-filter="all" type="button">
+          All
+        </button>
+<button class="filter-tab bg-surface-container-low text-on-surface-variant border border-outline-variant/40 hover:border-secondary font-label-lg text-label-lg px-4 py-2 rounded-lg transition-all duration-200" data-filter="exterior" type="button">
+          Exterior
+        </button>
+<button class="filter-tab bg-surface-container-low text-on-surface-variant border border-outline-variant/40 hover:border-secondary font-label-lg text-label-lg px-4 py-2 rounded-lg transition-all duration-200" data-filter="interior" type="button">
+          Interior Architecture
+        </button>
+<button class="filter-tab bg-surface-container-low text-on-surface-variant border border-outline-variant/40 hover:border-secondary font-label-lg text-label-lg px-4 py-2 rounded-lg transition-all duration-200" data-filter="dining" type="button">
+          Dining Spaces
+        </button>
+<button class="filter-tab bg-surface-container-low text-on-surface-variant border border-outline-variant/40 hover:border-secondary font-label-lg text-label-lg px-4 py-2 rounded-lg transition-all duration-200" data-filter="evening" type="button">
+          Evening Atmosphere
+        </button>
+</div>
+</section>
+<!-- Masonry Gallery -->
+<section class="masonry-grid" id="gallery-grid">
+<!-- Item 1: Entrance & Brick Facade -->
+<article class="masonry-item group cursor-pointer bg-surface-container-low border border-outline-variant/40 rounded-lg overflow-hidden" data-caption="Our iconic mustard-gold awning and exposed colonial brickwork welcoming guests into the warm timber-lined dining room." data-category="exterior interior" data-title="The Heritage Brick Entrance">
+<div class="relative overflow-hidden">
+<img alt="The Dutchman's Street brick entrance and awning" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSqg6CRQ5VsnNM1aaXVPtam2zfhTDxblNPajSCm-0sMVg_QR1F8cI-XvaUMe_bdjLWGYWiU9q5J-mnpFT3e1jHwo2yTpHcECW3IWtr8MSPj2x4o1thk7_QasunYhRNffFcJWTBJZEMUoa3widw6MVT_FsKEcge3LUZZIHvUbG5EyKu52mh8XbvHyaHNqcT4mtVpHA8_1f1UAM82wG2BqJb0s1MshwoPBD7QStVGNmnVS_S-ryv03O6ZQ"/>
+<div class="absolute inset-0 bg-primary/0 group-hover:bg-primary/20 transition-colors duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-primary-container/80 p-3 rounded-full">zoom_in</span>
+</div>
+</div>
+<div class="p-4 border-t border-outline-variant/30">
+<p class="font-label-sm text-label-sm text-secondary mb-1">Exterior • Interior Architecture</p>
+<h2 class="font-headline-sm text-headline-sm text-primary">The Heritage Brick Entrance</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Our iconic mustard-gold awning and exposed colonial brickwork welcoming guests into the warm dining room.</p>
+</div>
+</article>
+<!-- Item 2: Evening Courtyard & Stone Well -->
+<article class="masonry-item group cursor-pointer bg-surface-container-low border border-outline-variant/40 rounded-lg overflow-hidden" data-caption="Festooned string lights and wrought-iron streetlamps illuminate the central stone well and cobblestone promenade." data-category="evening exterior" data-title="Cobblestone Courtyard at Dusk">
+<div class="relative overflow-hidden">
+<img alt="Cobblestone courtyard at night with string lights and stone well" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXz5qe2CD6NHv7OtfsPm8lLaaVIPE8I6yIHLixPXhIcreLm4xHofK-ZPIuy1d5Fb8woI4wwh-3LjIACTU3gq7zld1YHvNhFkbgv3O92X1OoSBgK_B5o8gPamGy0HHPNMdICvy46u1isMZztelt0eDYtnWrWNz8pyLPvM41Z0BoEcFkzgzLrz4C4fZisOdQEGNPmiNnHhhksPXh8PGnPvX-4tayOihZqyLVT1q28UYIc1DO5R-Fy-N4pg"/>
+<div class="absolute inset-0 bg-primary/0 group-hover:bg-primary/20 transition-colors duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-primary-container/80 p-3 rounded-full">zoom_in</span>
+</div>
+</div>
+<div class="p-4 border-t border-outline-variant/30">
+<p class="font-label-sm text-label-sm text-secondary mb-1">Evening Atmosphere • Exterior</p>
+<h2 class="font-headline-sm text-headline-sm text-primary">Cobblestone Courtyard at Dusk</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Festooned string lights and wrought-iron streetlamps illuminate the central stone well and cobblestone promenade.</p>
+</div>
+</article>
+<!-- Item 3: Coastal Walkway -->
+<article class="masonry-item group cursor-pointer bg-surface-container-low border border-outline-variant/40 rounded-lg overflow-hidden" data-caption="Wrought-iron lanterns line the breezy cobblestone path leading directly toward the Indian Ocean horizon." data-category="exterior dining" data-title="The Coastal Promenade">
+<div class="relative overflow-hidden">
+<img alt="Daytime cobblestone walkway with streetlamps and ocean view" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxT2LlPkqJI0JnpD87n1IGqV5hwkP8i845qxA_eAPaQzC1JUVEB1vbSspp7dIzdgd5M5-smp2Gj8h4zJLhO2A7goP4akv5jm1mkuWkftCzeK4zY4qi6r5mdPbecEKTH1iuB8hY_Wx0iSQ1wS6kodXqndlgKcHU9-sfHZgEh7iZdPheTSqAlp-VOiBu1n3H4i4IvbPyRuX0AYJ83JxFhP2kvD8CvSHS8IUsWCv_Yhc34MKQv3-ECDgdxQ"/>
+<div class="absolute inset-0 bg-primary/0 group-hover:bg-primary/20 transition-colors duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-primary-container/80 p-3 rounded-full">zoom_in</span>
+</div>
+</div>
+<div class="p-4 border-t border-outline-variant/30">
+<p class="font-label-sm text-label-sm text-secondary mb-1">Exterior • Dining Spaces</p>
+<h2 class="font-headline-sm text-headline-sm text-primary">The Coastal Promenade</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Wrought-iron lanterns line the breezy cobblestone path leading directly toward the Indian Ocean horizon.</p>
+</div>
+</article>
+<!-- Item 4: Garden Dining Lawn -->
+<article class="masonry-item group cursor-pointer bg-surface-container-low border border-outline-variant/40 rounded-lg overflow-hidden" data-caption="Al fresco timber tables set beneath swaying palms and heritage streetlamps with uninterrupted sea breezes." data-category="dining exterior" data-title="Oceanfront Garden Tables">
+<div class="relative overflow-hidden">
+<img alt="Outdoor garden dining tables with wrought-iron streetlamps and ocean backdrop" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAwl8CO2nZnthuEKDcR_kG_PXwIG8JYrY5HpKJriJCOgC3WC9vFs_BjKU61UZhD-gXEKZL37qNzDmiPszeZ2MNQkyd3HJvYBmCVv_KdtXCLHK8iDlLFIDJAacHw9GMWLBxu--xsNvLZRLVjsUYrO_U_cqIBrv_rTG-WgCe5g4G9ZO8ISdYiDlYC66fJdbNJ7YQAQip3Ys9fHwLpYASf_Ygjg_YeVn-TLUNfLaF4A8GHBLXhgwR3S1KqA"/>
+<div class="absolute inset-0 bg-primary/0 group-hover:bg-primary/20 transition-colors duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-primary-container/80 p-3 rounded-full">zoom_in</span>
+</div>
+</div>
+<div class="p-4 border-t border-outline-variant/30">
+<p class="font-label-sm text-label-sm text-secondary mb-1">Dining Spaces • Exterior</p>
+<h2 class="font-headline-sm text-headline-sm text-primary">Oceanfront Garden Tables</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Al fresco timber tables set beneath swaying palms and heritage streetlamps with uninterrupted sea breezes.</p>
+</div>
+</article>
+<!-- Item 5: Twilight Lounge & Cinema -->
+<article class="masonry-item group cursor-pointer bg-surface-container-low border border-outline-variant/40 rounded-lg overflow-hidden" data-caption="Relaxed coastal evenings with vibrant floor cushions, warm string lights, and open-air screenings by the shore." data-category="evening dining" data-title="Twilight Lounge &amp; Open-Air Cinema">
+<div class="relative overflow-hidden">
+<img alt="Twilight garden lounge with string lights, poufs, and ocean view" class="w-full h-auto object-cover group-hover:scale-105 transition-transform duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnMMCwIg9QdnoEYedgQ1Khs6QEnd4iQ29JW15DzGyH5q1fLZj3KMjmElmPddhTvv1ApJNp_23RzC9TtUW3bnS1Vce6yRBrnMKfKAL4eECxSlDdq7nOCCGhJL0HKjXqrFfHskTyf5UghDe00uLSPMQ-qedx4vvJAlvnNMjSv5d9V8frRFpzXDKJUlgw-8_xO_RvaObUi6RuCIbYQPlQB6mJsROIbeI_Mkhg3sKaiVvkMKh_N_0x4SbSSw"/>
+<div class="absolute inset-0 bg-primary/0 group-hover:bg-primary/20 transition-colors duration-300 flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-primary-container/80 p-3 rounded-full">zoom_in</span>
+</div>
+</div>
+<div class="p-4 border-t border-outline-variant/30">
+<p class="font-label-sm text-label-sm text-secondary mb-1">Evening Atmosphere • Dining Spaces</p>
+<h2 class="font-headline-sm text-headline-sm text-primary">Twilight Lounge &amp; Open-Air Cinema</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Relaxed coastal evenings with vibrant floor cushions, warm string lights, and open-air screenings by the shore.</p>
+</div>
+</article>
+</section>
+<!-- Editorial CTA Banner -->
+<section class="mt-16 bg-surface-container-low border border-outline-variant/50 rounded-lg p-8 md:p-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-6" id="reserve">
+<div class="max-w-xl">
+<p class="font-label-md text-label-md text-secondary mb-2">EXPERIENCE IT IN PERSON</p>
+<h2 class="font-headline-md text-headline-md text-primary mb-2">Reserve Your Courtyard Table</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Join us for coastal Sri Lankan classics, wood-fired specialties, and twilight drinks along Matara's historic shoreline.
+        </p>
+</div>
+<div class="flex flex-wrap gap-4">
+<a class="bg-primary-container text-on-primary font-label-lg text-label-lg px-6 py-3 rounded-lg hover:bg-primary transition-colors duration-200" href="#">
+          Book a Table
+        </a>
+<a class="border border-primary-container text-primary font-label-lg text-label-lg px-6 py-3 rounded-lg hover:bg-primary-container/5 transition-colors duration-200" href="#">
+          View Our Menu
+        </a>
+</div>
+</section>
+</main>
+<!-- Lightbox Modal -->
+<div aria-label="Image Preview" aria-modal="true" class="fixed inset-0 z-50 hidden bg-primary/95 backdrop-blur-sm flex items-center justify-center p-4 md:p-8" id="lightbox" role="dialog">
+<button aria-label="Close Preview" class="absolute top-6 right-6 text-on-primary hover:text-secondary-fixed-dim p-2 rounded-full transition-colors" id="lightbox-close" type="button">
+<span class="material-symbols-outlined text-3xl">close</span>
+</button>
+<button aria-label="Previous Image" class="absolute left-4 md:left-8 text-on-primary hover:text-secondary-fixed-dim p-2 rounded-full transition-colors" id="lightbox-prev" type="button">
+<span class="material-symbols-outlined text-3xl">chevron_left</span>
+</button>
+<div class="max-w-5xl w-full flex flex-col items-center">
+<img alt="" class="max-h-[75vh] w-auto object-contain rounded-lg border border-outline-variant/30" id="lightbox-img" src=""/>
+<div class="mt-4 text-center max-w-2xl">
+<h3 class="font-headline-sm text-headline-sm text-on-primary" id="lightbox-title"></h3>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim mt-1" id="lightbox-caption"></p>
+</div>
+</div>
+<button aria-label="Next Image" class="absolute right-4 md:right-8 text-on-primary hover:text-secondary-fixed-dim p-2 rounded-full transition-colors" id="lightbox-next" type="button">
+<span class="material-symbols-outlined text-3xl">chevron_right</span>
+</button>
+</div>
+<!-- Footer -->
+<footer class="bg-primary-container dark:bg-primary text-on-primary dark:text-on-primary border-t border-outline-variant dark:border-on-primary-fixed-variant">
+<div class="w-full max-w-7xl mx-auto px-4 md:px-16 py-12 flex flex-col gap-8">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-6">
+<div class="flex items-center gap-4">
+<img alt="The Dutchman's Street Logo" class="h-12 w-auto object-contain rounded bg-surface p-1.5" src="https://lh3.googleusercontent.com/aida/ALJJyrDjs5Av2CA6QkUbDmMzf1Tci-GgO0yOOqCd_eX8yEUUmfM3n4WHYBoWkvSwYyck1AVpYs_WDHmfb1h69SlN1I9_NvCMbpCAqL6ENfhTWIy1vmk5j_X6QcbE79d1WvOWNN24IUxbXkCQB2uK4kXrZQ0jqdgZqDtLJiefOc1G3GH377tJ_PVcNbimXGsQTiIFMsWmMPyLH2VCKffPx3JuVTtDLL6MTPOSTP0A86-Mwb6M_g"/>
+<div>
+<p class="font-headline-sm text-headline-sm text-on-primary">The Dutchman's Street</p>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim">Matara, Sri Lanka</p>
+</div>
+</div>
+<nav class="flex flex-wrap gap-6">
+<a class="text-primary-fixed-dim font-body-sm text-body-sm hover:text-secondary-fixed transition-colors duration-200" href="#">Home</a>
+<a class="text-primary-fixed-dim font-body-sm text-body-sm hover:text-secondary-fixed transition-colors duration-200" href="#">Our Story</a>
+<a class="text-primary-fixed-dim font-body-sm text-body-sm hover:text-secondary-fixed transition-colors duration-200" href="#">Menu</a>
+<a class="text-secondary-fixed-dim font-label-lg text-label-lg hover:text-secondary-fixed transition-colors duration-200" href="#">Gallery</a>
+<a class="text-primary-fixed-dim font-body-sm text-body-sm hover:text-secondary-fixed transition-colors duration-200" href="#">Reviews</a>
+<a class="text-primary-fixed-dim font-body-sm text-body-sm hover:text-secondary-fixed transition-colors duration-200" href="#">Contact</a>
+<a class="text-primary-fixed-dim font-body-sm text-body-sm hover:text-secondary-fixed transition-colors duration-200" href="#">Privacy Policy</a>
+</nav>
+</div>
+<div class="border-t border-on-primary-fixed-variant/40 pt-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+<p class="font-body-sm text-body-sm text-primary-fixed-dim">Copyright © 2026 The Dutchman's Street. All Rights Reserved.</p>
+</div>
+</div>
+</footer>
+<script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Filter tabs logic
+    const filterTabs = document.querySelectorAll('.filter-tab');
+    const galleryItems = Array.from(document.querySelectorAll('.masonry-item'));
+
+    filterTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        const filter = tab.getAttribute('data-filter');
+
+        filterTabs.forEach(t => {
+          t.classList.remove('active', 'bg-primary-container', 'text-on-primary');
+          t.classList.add('bg-surface-container-low', 'text-on-surface-variant', 'border', 'border-outline-variant/40');
+        });
+        tab.classList.add('active', 'bg-primary-container', 'text-on-primary');
+        tab.classList.remove('bg-surface-container-low', 'text-on-surface-variant', 'border', 'border-outline-variant/40');
+
+        galleryItems.forEach(item => {
+          const categories = item.getAttribute('data-category').split(' ');
+          if (filter === 'all' || categories.includes(filter)) {
+            item.style.display = 'block';
+          } else {
+            item.style.display = 'none';
+          }
+        });
+      });
+    });
+
+    // Lightbox logic
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxTitle = document.getElementById('lightbox-title');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+    const lightboxClose = document.getElementById('lightbox-close');
+    const lightboxPrev = document.getElementById('lightbox-prev');
+    const lightboxNext = document.getElementById('lightbox-next');
+
+    let currentIndex = 0;
+
+    function getVisibleItems() {
+      return galleryItems.filter(item => item.style.display !== 'none');
+    }
+
+    function openLightbox(index) {
+      const visible = getVisibleItems();
+      if (!visible.length) return;
+      currentIndex = (index + visible.length) % visible.length;
+      const item = visible[currentIndex];
+      const img = item.querySelector('img');
+      lightboxImg.src = img.src;
+      lightboxImg.alt = img.alt;
+      lightboxTitle.textContent = item.getAttribute('data-title');
+      lightboxCaption.textContent = item.getAttribute('data-caption');
+      lightbox.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      lightbox.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    galleryItems.forEach(item => {
+      item.addEventListener('click', () => {
+        const visible = getVisibleItems();
+        const index = visible.indexOf(item);
+        openLightbox(index);
+      });
+    });
+
+    lightboxClose.addEventListener('click', closeLightbox);
+    lightboxPrev.addEventListener('click', () => openLightbox(currentIndex - 1));
+    lightboxNext.addEventListener('click', () => openLightbox(currentIndex + 1));
+
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (lightbox.classList.contains('hidden')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') openLightbox(currentIndex - 1);
+      if (e.key === 'ArrowRight') openLightbox(currentIndex + 1);
+    });
+  </script>
+</body></html>

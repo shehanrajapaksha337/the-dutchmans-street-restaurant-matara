@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Dutchman's Street — Matara, Sri Lanka</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-error-container": "#93000a",
+            "error-container": "#ffdad6",
+            "on-surface-variant": "#414844",
+            "secondary": "#755a2a",
+            "on-primary-fixed-variant": "#2c4d3e",
+            "surface-container-highest": "#e5e2e1",
+            "on-primary": "#ffffff",
+            "on-secondary-container": "#775d2d",
+            "background": "#fcf9f8",
+            "on-secondary-fixed": "#271900",
+            "surface-tint": "#446555",
+            "primary": "#012317",
+            "primary-fixed": "#c6ebd6",
+            "secondary-fixed-dim": "#e5c188",
+            "surface-dim": "#dcd9d9",
+            "surface-variant": "#e5e2e1",
+            "on-error": "#ffffff",
+            "on-tertiary-fixed-variant": "#723520",
+            "secondary-fixed": "#ffdea9",
+            "secondary-container": "#fcd89c",
+            "surface-bright": "#fcf9f8",
+            "inverse-primary": "#aacfbb",
+            "surface-container-low": "#f6f3f2",
+            "on-surface": "#1b1b1b",
+            "tertiary": "#3c0e00",
+            "outline": "#727974",
+            "on-secondary-fixed-variant": "#5b4315",
+            "on-tertiary": "#ffffff",
+            "primary-fixed-dim": "#aacfbb",
+            "on-primary-container": "#80a391",
+            "inverse-on-surface": "#f3f0ef",
+            "inverse-surface": "#313030",
+            "on-primary-fixed": "#002115",
+            "on-tertiary-container": "#d6876b",
+            "error": "#ba1a1a",
+            "primary-container": "#18392b",
+            "on-tertiary-fixed": "#390c00",
+            "on-background": "#1b1b1b",
+            "surface-container-lowest": "#ffffff",
+            "surface-container": "#f0eded",
+            "on-secondary": "#ffffff",
+            "tertiary-fixed": "#ffdbcf",
+            "tertiary-fixed-dim": "#ffb59c",
+            "surface-container-high": "#eae7e7",
+            "outline-variant": "#c1c8c2",
+            "surface": "#fcf9f8",
+            "tertiary-container": "#58220e"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-xl": "4rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "gutter": "1.5rem",
+            "margin": "2rem",
+            "space-lg": "2rem"
+          },
+          "fontFamily": {
+            "body-lg": ["Inter"],
+            "label-md": ["Inter"],
+            "headline-lg-mobile": ["Playfair Display"],
+            "label-sm": ["Inter"],
+            "display-lg-mobile": ["Playfair Display"],
+            "headline-lg": ["Playfair Display"],
+            "body-sm": ["Inter"],
+            "body-md": ["Inter"],
+            "title-lg": ["Inter"],
+            "label-lg": ["Inter"],
+            "display-lg": ["Playfair Display"],
+            "headline-md": ["Playfair Display"],
+            "headline-sm": ["Playfair Display"]
+          },
+          "fontSize": {
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.08em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.06em", "fontWeight": "500" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.015em", "fontWeight": "600" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.01em", "fontWeight": "500" }],
+            "body-sm": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "body-md": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.04em", "fontWeight": "600" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "fontWeight": "500" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "fontWeight": "500" }]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-secondary-container selection:text-on-secondary-fixed">
+<!-- Sticky TopNavBar -->
+<header class="fixed top-0 left-0 right-0 z-50 transition-colors duration-300 bg-transparent text-on-primary" id="top-navbar">
+<div class="w-full max-w-7xl mx-auto px-4 md:px-16 flex justify-between items-center py-4">
+<a class="flex items-center gap-3 shrink-0" href="#home">
+<img alt="The Dutchman's Street Logo" class="h-10 w-auto object-contain rounded-sm" src="https://lh3.googleusercontent.com/aida/ALJJyrDjs5Av2CA6QkUbDmMzf1Tci-GgO0yOOqCd_eX8yEUUmfM3n4WHYBoWkvSwYyck1AVpYs_WDHmfb1h69SlN1I9_NvCMbpCAqL6ENfhTWIy1vmk5j_X6QcbE79d1WvOWNN24IUxbXkCQB2uK4kXrZQ0jqdgZqDtLJiefOc1G3GH377tJ_PVcNbimXGsQTiIFMsWmMPyLH2VCKffPx3JuVTtDLL6MTPOSTP0A86-Mwb6M_g"/>
+</a>
+<nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-8">
+<a class="nav-link-active text-secondary-fixed-dim border-b-2 border-secondary-fixed-dim pb-1 font-label-lg text-label-lg transition-colors duration-200" href="#home">Home</a>
+<a class="nav-link-item text-on-primary/90 hover:text-secondary-fixed font-label-lg text-label-lg transition-colors duration-200" href="#our-story">Our Story</a>
+<a class="nav-link-item text-on-primary/90 hover:text-secondary-fixed font-label-lg text-label-lg transition-colors duration-200" href="#menu">Menu</a>
+<a class="nav-link-item text-on-primary/90 hover:text-secondary-fixed font-label-lg text-label-lg transition-colors duration-200" href="#gallery">Gallery</a>
+<a class="nav-link-item text-on-primary/90 hover:text-secondary-fixed font-label-lg text-label-lg transition-colors duration-200" href="#reviews">Reviews</a>
+<a class="nav-link-item text-on-primary/90 hover:text-secondary-fixed font-label-lg text-label-lg transition-colors duration-200" href="#contact">Contact</a>
+</nav>
+<div class="flex items-center gap-3">
+<a class="hidden sm:inline-flex items-center justify-center bg-primary-container text-on-primary border border-secondary-fixed-dim/50 hover:bg-primary px-6 py-2.5 rounded-lg font-label-lg text-label-lg transition-all duration-200 active:scale-95" href="#reservations">
+          Book a Table
+        </a>
+<button aria-label="Open menu" class="lg:hidden p-2 rounded-lg border border-on-primary/30 text-on-primary" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Drawer -->
+<div class="hidden lg:hidden bg-surface text-on-surface border-b border-outline-variant px-6 py-6 space-y-4" id="mobile-drawer">
+<div class="flex flex-col gap-3">
+<a class="font-label-lg text-label-lg text-primary border-l-2 border-secondary pl-3 py-1" href="#home">Home</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary pl-3 py-1" href="#our-story">Our Story</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary pl-3 py-1" href="#menu">Menu</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary pl-3 py-1" href="#gallery">Gallery</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary pl-3 py-1" href="#reviews">Reviews</a>
+<a class="font-label-lg text-label-lg text-on-surface-variant hover:text-secondary pl-3 py-1" href="#contact">Contact</a>
+</div>
+<a class="block w-full text-center bg-primary-container text-on-primary py-3 rounded-lg font-label-lg text-label-lg" href="#reservations">
+        Book a Table
+      </a>
+</div>
+</header>
+<main>
+<!-- 1. Full-Screen Cinematic Hero -->
+<section class="relative min-h-screen flex items-center justify-center overflow-hidden bg-primary" id="home">
+<img alt="The Dutchman's Street evening courtyard" class="absolute inset-0 w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXz5qe2CD6NHv7OtfsPm8lLaaVIPE8I6yIHLixPXhIcreLm4xHofK-ZPIuy1d5Fb8woI4wwh-3LjIACTU3gq7zld1YHvNhFkbgv3O92X1OoSBgK_B5o8gPamGy0HHPNMdICvy46u1isMZztelt0eDYtnWrWNz8pyLPvM41Z0BoEcFkzgzLrz4C4fZisOdQEGNPmiNnHhhksPXh8PGnPvX-4tayOihZqyLVT1q28UYIc1DO5R-Fy-N4pg"/>
+<div class="absolute inset-0 bg-gradient-to-b from-primary/80 via-primary/55 to-primary/85"></div>
+<div class="relative z-10 w-full max-w-7xl mx-auto px-4 md:px-16 pt-24 pb-16 flex flex-col items-center text-center">
+<!-- Google Rating Badge -->
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-surface/10 backdrop-blur-sm border border-secondary-fixed-dim/40 text-secondary-fixed mb-8">
+<span class="material-symbols-outlined text-secondary-fixed-dim text-base" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md">4.4 Stars | 1,860 Reviews</span>
+</div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-primary max-w-4xl mb-6">
+          Where Heritage Meets Exceptional Taste
+        </h1>
+<p class="font-body-lg text-body-lg text-on-primary/90 max-w-2xl mb-10">
+          Discover a memorable dining experience in the heart of historic Matara, where timeless charm meets delicious flavours and warm Sri Lankan hospitality.
+        </p>
+<div class="flex flex-col sm:flex-row items-center gap-4">
+<a class="w-full sm:w-auto inline-flex items-center justify-center bg-primary-container text-on-primary border border-secondary-fixed-dim/60 hover:bg-primary px-8 py-3.5 rounded-lg font-label-lg text-label-lg transition-all duration-200 active:scale-95" href="#menu">
+            Explore Our Menu
+          </a>
+<a class="w-full sm:w-auto inline-flex items-center justify-center bg-surface/10 backdrop-blur-sm text-on-primary border border-on-primary/40 hover:border-secondary-fixed-dim hover:text-secondary-fixed px-8 py-3.5 rounded-lg font-label-lg text-label-lg transition-all duration-200 active:scale-95" href="#reservations">
+            Book a Table
+          </a>
+</div>
+</div>
+<!-- Scroll-down Indicator -->
+<a class="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 flex flex-col items-center gap-1 text-on-primary/80 hover:text-secondary-fixed transition-colors" href="#our-story">
+<span class="font-label-sm text-label-sm">Scroll</span>
+<span class="material-symbols-outlined animate-bounce">keyboard_arrow_down</span>
+</a>
+</section>
+<!-- 2. About Us Split Section -->
+<section class="py-20 md:py-28 bg-surface" id="our-story">
+<div class="w-full max-w-7xl mx-auto px-4 md:px-16">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+<div class="lg:col-span-6">
+<div class="p-3 bg-surface-container-low border border-outline-variant rounded-lg">
+<img alt="The Dutchman's Street historic entrance" class="w-full h-[420px] md:h-[520px] object-cover rounded" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSqg6CRQ5VsnNM1aaXVPtam2zfhTDxblNPajSCm-0sMVg_QR1F8cI-XvaUMe_bdjLWGYWiU9q5J-mnpFT3e1jHwo2yTpHcECW3IWtr8MSPj2x4o1thk7_QasunYhRNffFcJWTBJZEMUoa3widw6MVT_FsKEcge3LUZZIHvUbG5EyKu52mh8XbvHyaHNqcT4mtVpHA8_1f1UAM82wG2BqJb0s1MshwoPBD7QStVGNmnVS_S-ryv03O6ZQ"/>
+</div>
+</div>
+<div class="lg:col-span-6 space-y-6">
+<p class="font-label-md text-label-md text-secondary">OUR STORY</p>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">
+              A Taste of Timeless Elegance
+            </h2>
+<div class="w-16 h-px bg-secondary"></div>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Tucked along historic Court Road in Matara, The Dutchman's Street celebrates the architectural soul of Dutch colonial heritage blended with the warmth of southern Sri Lankan coastal living.
+            </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              From our brick-and-timber courtyard to our open-air veranda lit by wrought-iron streetlamps, every evening is crafted for unhurried conversation, authentic flavours, and enduring memories.
+            </p>
+<div class="pt-2">
+<a class="inline-flex items-center gap-2 border border-primary-container text-primary-container hover:bg-primary-container hover:text-on-primary px-6 py-3 rounded-lg font-label-lg text-label-lg transition-colors duration-200" href="#experience">
+                Discover Our Story
+                <span class="material-symbols-outlined text-base">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. Menu Preview Section -->
+<section class="py-20 md:py-28 bg-surface-container-low border-y border-outline-variant" id="menu">
+<div class="w-full max-w-7xl mx-auto px-4 md:px-16">
+<div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+<p class="font-label-md text-label-md text-secondary">EXPLORE THE FLAVOURS</p>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">
+            Crafted to Delight
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            A curated preview of our kitchen's favourites—pairing fresh southern coastal seafood, heirloom Sri Lankan spices, and wood-fired classics.
+          </p>
+</div>
+<!-- Interactive Category Tabs -->
+<div aria-label="Menu Categories" class="flex flex-wrap justify-center gap-2 mb-10" id="menu-tabs" role="tablist">
+<button class="menu-tab px-4 py-2 rounded-lg font-label-lg text-label-lg border border-primary-container bg-primary-container text-on-primary transition-colors" data-category="starters" type="button">Starters</button>
+<button class="menu-tab px-4 py-2 rounded-lg font-label-lg text-label-lg border border-outline-variant bg-surface text-on-surface-variant hover:border-secondary transition-colors" data-category="mains" type="button">Main Courses</button>
+<button class="menu-tab px-4 py-2 rounded-lg font-label-lg text-label-lg border border-outline-variant bg-surface text-on-surface-variant hover:border-secondary transition-colors" data-category="srilankan" type="button">Sri Lankan Cuisine</button>
+<button class="menu-tab px-4 py-2 rounded-lg font-label-lg text-label-lg border border-outline-variant bg-surface text-on-surface-variant hover:border-secondary transition-colors" data-category="seafood" type="button">Seafood</button>
+<button class="menu-tab px-4 py-2 rounded-lg font-label-lg text-label-lg border border-outline-variant bg-surface text-on-surface-variant hover:border-secondary transition-colors" data-category="pasta" type="button">Pasta &amp; Pizza</button>
+<button class="menu-tab px-4 py-2 rounded-lg font-label-lg text-label-lg border border-outline-variant bg-surface text-on-surface-variant hover:border-secondary transition-colors" data-category="desserts" type="button">Desserts</button>
+<button class="menu-tab px-4 py-2 rounded-lg font-label-lg text-label-lg border border-outline-variant bg-surface text-on-surface-variant hover:border-secondary transition-colors" data-category="beverages" type="button">Beverages</button>
+</div>
+<!-- Menu Items Container -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 bg-surface border border-outline-variant rounded-lg p-6 md:p-10" id="menu-items-grid">
+<!-- Populated by JS -->
+</div>
+<div class="text-center mt-10">
+<a class="inline-flex items-center justify-center bg-primary-container text-on-primary hover:bg-primary px-8 py-3.5 rounded-lg font-label-lg text-label-lg transition-colors duration-200" href="#reservations">
+            View Full Menu
+          </a>
+</div>
+</div>
+</section>
+<!-- 4. Dining Experience Section -->
+<section class="py-20 md:py-28 bg-surface" id="experience">
+<div class="w-full max-w-7xl mx-auto px-4 md:px-16">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+<div class="space-y-3 max-w-2xl">
+<p class="font-label-md text-label-md text-secondary">THE ATMOSPHERE</p>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">
+              More Than Just a Meal
+            </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+            Whether it is an intimate candlelit dinner or a lively coastal gathering, our spaces adapt to every occasion.
+          </p>
+</div>
+<!-- Asymmetric Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<div class="md:col-span-7 bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden flex flex-col">
+<img alt="Dutch Colonial Charm cobblestone walkway" class="w-full h-72 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxT2LlPkqJI0JnpD87n1IGqV5hwkP8i845qxA_eAPaQzC1JUVEB1vbSspp7dIzdgd5M5-smp2Gj8h4zJLhO2A7goP4akv5jm1mkuWkftCzeK4zY4qi6r5mdPbecEKTH1iuB8hY_Wx0iSQ1wS6kodXqndlgKcHU9-sfHZgEh7iZdPheTSqAlp-VOiBu1n3H4i4IvbPyRuX0AYJ83JxFhP2kvD8CvSHS8IUsWCv_Yhc34MKQv3-ECDgdxQ"/>
+<div class="p-6 space-y-2">
+<h3 class="font-headline-sm text-headline-sm text-primary">Dutch Colonial Charm</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Stroll beneath wrought-iron streetlamps along cobblestone paths framed by tropical palms and historic brickwork.
+              </p>
+</div>
+</div>
+<div class="md:col-span-5 bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden flex flex-col">
+<img alt="Romantic Dining by the ocean" class="w-full h-72 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAwl8CO2nZnthuEKDcR_kG_PXwIG8JYrY5HpKJriJCOgC3WC9vFs_BjKU61UZhD-gXEKZL37qNzDmiPszeZ2MNQkyd3HJvYBmCVv_KdtXCLHK8iDlLFIDJAacHw9GMWLBxu--xsNvLZRLVjsUYrO_U_cqIBrv_rTG-WgCe5g4G9ZO8ISdYiDlYC66fJdbNJ7YQAQip3Ys9fHwLpYASf_Ygjg_YeVn-TLUNfLaF4A8GHBLXhgwR3S1KqA"/>
+<div class="p-6 space-y-2">
+<h3 class="font-headline-sm text-headline-sm text-primary">Romantic Dining</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Intimate garden tables with ocean breezes and warm twilight glow—ideal for unforgettable evenings.
+              </p>
+</div>
+</div>
+<div class="md:col-span-5 bg-surface-container-low border border-outline-variant rounded-lg p-6 flex flex-col justify-between space-y-6">
+<div class="space-y-4">
+<div class="pb-4 border-b border-outline-variant">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1">Family Gatherings</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Generous courtyard seating and welcoming hospitality for every generation.</p>
+</div>
+<div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-1">Special Occasions</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Curated group menus and private garden corners for birthdays, anniversaries, and celebrations.</p>
+</div>
+</div>
+<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-primary hover:text-secondary transition-colors" href="#reservations">
+              Inquire for Private Events
+              <span class="material-symbols-outlined text-base">arrow_forward</span>
+</a>
+</div>
+<div class="md:col-span-7 bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden flex flex-col">
+<img alt="Tropical Dining Atmosphere" class="w-full h-72 object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnMMCwIg9QdnoEYedgQ1Khs6QEnd4iQ29JW15DzGyH5q1fLZj3KMjmElmPddhTvv1ApJNp_23RzC9TtUW3bnS1Vce6yRBrnMKfKAL4eECxSlDdq7nOCCGhJL0HKjXqrFfHskTyf5UghDe00uLSPMQ-qedx4vvJAlvnNMjSv5d9V8frRFpzXDKJUlgw-8_xO_RvaObUi6RuCIbYQPlQB6mJsROIbeI_Mkhg3sKaiVvkMKh_N_0x4SbSSw"/>
+<div class="p-6 space-y-2">
+<h3 class="font-headline-sm text-headline-sm text-primary">Tropical Dining Atmosphere</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">
+                Unwind in our open-air coastal lounge under string lights with the sound of the Indian Ocean nearby.
+              </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Gallery Preview -->
+<section class="py-20 md:py-28 bg-surface-container-low border-y border-outline-variant" id="gallery">
+<div class="w-full max-w-7xl mx-auto px-4 md:px-16">
+<div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
+<p class="font-label-md text-label-md text-secondary">MOMENTS AT THE DUTCHMAN'S STREET</p>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">
+            A Glimpse Into Our World
+          </h2>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="p-2 bg-surface border border-outline-variant rounded-lg">
+<img alt="Historic brick entrance" class="w-full h-64 object-cover rounded" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSqg6CRQ5VsnNM1aaXVPtam2zfhTDxblNPajSCm-0sMVg_QR1F8cI-XvaUMe_bdjLWGYWiU9q5J-mnpFT3e1jHwo2yTpHcECW3IWtr8MSPj2x4o1thk7_QasunYhRNffFcJWTBJZEMUoa3widw6MVT_FsKEcge3LUZZIHvUbG5EyKu52mh8XbvHyaHNqcT4mtVpHA8_1f1UAM82wG2BqJb0s1MshwoPBD7QStVGNmnVS_S-ryv03O6ZQ"/>
+</div>
+<div class="p-2 bg-surface border border-outline-variant rounded-lg">
+<img alt="Evening courtyard string lights" class="w-full h-64 object-cover rounded" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXz5qe2CD6NHv7OtfsPm8lLaaVIPE8I6yIHLixPXhIcreLm4xHofK-ZPIuy1d5Fb8woI4wwh-3LjIACTU3gq7zld1YHvNhFkbgv3O92X1OoSBgK_B5o8gPamGy0HHPNMdICvy46u1isMZztelt0eDYtnWrWNz8pyLPvM41Z0BoEcFkzgzLrz4C4fZisOdQEGNPmiNnHhhksPXh8PGnPvX-4tayOihZqyLVT1q28UYIc1DO5R-Fy-N4pg"/>
+</div>
+<div class="p-2 bg-surface border border-outline-variant rounded-lg">
+<img alt="Cobblestone path and ocean" class="w-full h-64 object-cover rounded" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxT2LlPkqJI0JnpD87n1IGqV5hwkP8i845qxA_eAPaQzC1JUVEB1vbSspp7dIzdgd5M5-smp2Gj8h4zJLhO2A7goP4akv5jm1mkuWkftCzeK4zY4qi6r5mdPbecEKTH1iuB8hY_Wx0iSQ1wS6kodXqndlgKcHU9-sfHZgEh7iZdPheTSqAlp-VOiBu1n3H4i4IvbPyRuX0AYJ83JxFhP2kvD8CvSHS8IUsWCv_Yhc34MKQv3-ECDgdxQ"/>
+</div>
+<div class="p-2 bg-surface border border-outline-variant rounded-lg sm:col-span-2 lg:col-span-2">
+<img alt="Twilight garden lounge" class="w-full h-72 object-cover rounded" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBnMMCwIg9QdnoEYedgQ1Khs6QEnd4iQ29JW15DzGyH5q1fLZj3KMjmElmPddhTvv1ApJNp_23RzC9TtUW3bnS1Vce6yRBrnMKfKAL4eECxSlDdq7nOCCGhJL0HKjXqrFfHskTyf5UghDe00uLSPMQ-qedx4vvJAlvnNMjSv5d9V8frRFpzXDKJUlgw-8_xO_RvaObUi6RuCIbYQPlQB6mJsROIbeI_Mkhg3sKaiVvkMKh_N_0x4SbSSw"/>
+</div>
+<div class="p-2 bg-surface border border-outline-variant rounded-lg">
+<img alt="Garden dining tables" class="w-full h-72 object-cover rounded" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBAwl8CO2nZnthuEKDcR_kG_PXwIG8JYrY5HpKJriJCOgC3WC9vFs_BjKU61UZhD-gXEKZL37qNzDmiPszeZ2MNQkyd3HJvYBmCVv_KdtXCLHK8iDlLFIDJAacHw9GMWLBxu--xsNvLZRLVjsUYrO_U_cqIBrv_rTG-WgCe5g4G9ZO8ISdYiDlYC66fJdbNJ7YQAQip3Ys9fHwLpYASf_Ygjg_YeVn-TLUNfLaF4A8GHBLXhgwR3S1KqA"/>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Customer Reviews -->
+<section class="py-20 md:py-28 bg-surface" id="reviews">
+<div class="w-full max-w-7xl mx-auto px-4 md:px-16">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+<div class="space-y-3">
+<p class="font-label-md text-label-md text-secondary">GUEST EXPERIENCES</p>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">
+              Loved by Our Guests
+            </h2>
+</div>
+<div class="flex items-center gap-4 bg-surface-container-low border border-outline-variant px-6 py-4 rounded-lg">
+<div>
+<div class="font-headline-md text-headline-md text-primary">4.4 / 5</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">1,860 Google Reviews</div>
+</div>
+<div class="flex text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined">star_half</span>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+<article class="bg-surface-container-low border border-outline-variant rounded-lg p-6 flex flex-col justify-between space-y-4">
+<p class="font-body-md text-body-md text-on-surface-variant">
+              "An unforgettable evening in Matara. The courtyard under the string lights feels magical, and the Sri Lankan seafood platter was cooked to perfection."
+            </p>
+<div class="pt-4 border-t border-outline-variant flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-primary">Amaya Perera</span>
+<span class="font-label-sm text-label-sm text-secondary">Google Review</span>
+</div>
+</article>
+<article class="bg-surface-container-low border border-outline-variant rounded-lg p-6 flex flex-col justify-between space-y-4">
+<p class="font-body-md text-body-md text-on-surface-variant">
+              "Warm hospitality, historic Dutch colonial charm, and a relaxed coastal breeze. Our favourite dinner spot along the southern coast."
+            </p>
+<div class="pt-4 border-t border-outline-variant flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-primary">Liam &amp; Sophie</span>
+<span class="font-label-sm text-label-sm text-secondary">Google Review</span>
+</div>
+</article>
+<article class="bg-surface-container-low border border-outline-variant rounded-lg p-6 flex flex-col justify-between space-y-4">
+<p class="font-body-md text-body-md text-on-surface-variant">
+              "Great variety on the menu—from authentic rice and curry to wood-fired pizza. Attentive staff and a wonderful atmosphere for families."
+            </p>
+<div class="pt-4 border-t border-outline-variant flex items-center justify-between">
+<span class="font-label-lg text-label-lg text-primary">Rohan Silva</span>
+<span class="font-label-sm text-label-sm text-secondary">Google Review</span>
+</div>
+</article>
+</div>
+<div class="text-center">
+<a class="inline-flex items-center gap-2 border border-primary-container text-primary-container hover:bg-primary-container hover:text-on-primary px-6 py-3 rounded-lg font-label-lg text-label-lg transition-colors duration-200" href="#contact">
+            Read Reviews on Google
+            <span class="material-symbols-outlined text-base">open_in_new</span>
+</a>
+</div>
+</div>
+</section>
+<!-- 7. Dark Forest-Green Reservation CTA & Opening Hours -->
+<section class="py-20 bg-primary-container text-on-primary border-t border-outline-variant" id="reservations">
+<div class="w-full max-w-7xl mx-auto px-4 md:px-16">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+<div class="lg:col-span-7 space-y-4">
+<p class="font-label-md text-label-md text-secondary-fixed-dim">RESERVATIONS</p>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-primary">
+              Reserve Your Table Tonight
+            </h2>
+<p class="font-body-md text-body-md text-primary-fixed-dim max-w-xl">
+              Join us for lunch, sunset drinks, or dinner in our historic courtyard. Walk-ins are welcome, and reservations are recommended for weekend evenings.
+            </p>
+<div class="pt-4 flex flex-wrap gap-4">
+<a class="inline-flex items-center gap-2 bg-secondary-fixed text-on-secondary-fixed hover:bg-secondary-fixed-dim px-6 py-3.5 rounded-lg font-label-lg text-label-lg transition-colors" href="tel:+94412236555">
+<span class="material-symbols-outlined text-base">call</span>
+                Book a Table: +94 41 223 6555
+              </a>
+</div>
+</div>
+<div class="lg:col-span-5 bg-primary/60 border border-on-primary-fixed-variant rounded-lg p-6 md:p-8 space-y-4">
+<h3 class="font-headline-sm text-headline-sm text-secondary-fixed">Opening Hours</h3>
+<div class="space-y-3 font-body-sm text-body-sm text-primary-fixed-dim">
+<div class="flex justify-between pb-2 border-b border-on-primary-fixed-variant">
+<span>Monday – Thursday</span>
+<span class="text-on-primary">11:00 AM – 10:30 PM</span>
+</div>
+<div class="flex justify-between pb-2 border-b border-on-primary-fixed-variant">
+<span>Friday – Sunday</span>
+<span class="text-on-primary">11:00 AM – 11:30 PM</span>
+</div>
+<div class="flex justify-between">
+<span>Location</span>
+<span class="text-on-primary text-right">09, Court Road, Dutch, Matara</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- 8. Footer -->
+<footer class="bg-primary-container dark:bg-primary text-on-primary border-t border-outline-variant dark:border-on-primary-fixed-variant" id="contact">
+<div class="w-full max-w-7xl mx-auto px-4 md:px-16 py-12 flex flex-col gap-8">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8 items-start">
+<div class="md:col-span-4 space-y-4">
+<img alt="The Dutchman's Street Logo" class="h-12 w-auto object-contain rounded-sm" src="https://lh3.googleusercontent.com/aida/ALJJyrDjs5Av2CA6QkUbDmMzf1Tci-GgO0yOOqCd_eX8yEUUmfM3n4WHYBoWkvSwYyck1AVpYs_WDHmfb1h69SlN1I9_NvCMbpCAqL6ENfhTWIy1vmk5j_X6QcbE79d1WvOWNN24IUxbXkCQB2uK4kXrZQ0jqdgZqDtLJiefOc1G3GH377tJ_PVcNbimXGsQTiIFMsWmMPyLH2VCKffPx3JuVTtDLL6MTPOSTP0A86-Mwb6M_g"/>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim">
+            09, Court Road, Dutch, Matara 81000, Sri Lanka
+          </p>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim">
+            Phone: <a class="hover:text-secondary-fixed transition-colors" href="tel:+94412236555">+94 41 223 6555</a>
+</p>
+</div>
+<div class="md:col-span-5 flex flex-wrap gap-x-6 gap-y-3">
+<a class="text-secondary-fixed-dim font-label-lg text-label-lg hover:text-secondary-fixed transition-colors duration-200" href="#home">Home</a>
+<a class="text-primary-fixed-dim font-body-sm text-body-sm hover:text-secondary-fixed transition-colors duration-200" href="#our-story">Our Story</a>
+<a class="text-primary-fixed-dim font-body-sm text-body-sm hover:text-secondary-fixed transition-colors duration-200" href="#menu">Menu</a>
+<a class="text-primary-fixed-dim font-body-sm text-body-sm hover:text-secondary-fixed transition-colors duration-200" href="#gallery">Gallery</a>
+<a class="text-primary-fixed-dim font-body-sm text-body-sm hover:text-secondary-fixed transition-colors duration-200" href="#reviews">Reviews</a>
+<a class="text-primary-fixed-dim font-body-sm text-body-sm hover:text-secondary-fixed transition-colors duration-200" href="#contact">Contact</a>
+<a class="text-primary-fixed-dim font-body-sm text-body-sm hover:text-secondary-fixed transition-colors duration-200" href="#contact">Privacy Policy</a>
+</div>
+<div class="md:col-span-3 flex md:justify-end items-center gap-4">
+<a aria-label="Instagram" class="p-2 rounded-lg border border-on-primary-fixed-variant text-primary-fixed-dim hover:text-secondary-fixed hover:border-secondary-fixed transition-colors" href="#contact">
+<span class="material-symbols-outlined text-lg">photo_camera</span>
+</a>
+<a aria-label="Facebook" class="p-2 rounded-lg border border-on-primary-fixed-variant text-primary-fixed-dim hover:text-secondary-fixed hover:border-secondary-fixed transition-colors" href="#contact">
+<span class="material-symbols-outlined text-lg">public</span>
+</a>
+<a aria-label="Back to Top" class="inline-flex items-center gap-1 px-3 py-2 rounded-lg border border-on-primary-fixed-variant text-primary-fixed-dim hover:text-secondary-fixed hover:border-secondary-fixed font-label-sm text-label-sm transition-colors" href="#home">
+            Back to Top
+            <span class="material-symbols-outlined text-base">arrow_upward</span>
+</a>
+</div>
+</div>
+<div class="pt-6 border-t border-on-primary-fixed-variant flex flex-col sm:flex-row justify-between items-center gap-4">
+<p class="font-body-sm text-body-sm text-primary-fixed-dim">
+          Copyright © 2026 The Dutchman's Street. All Rights Reserved.
+        </p>
+</div>
+</div>
+</footer>
+<script>
+    // Sticky TopNavBar scroll transition
+    const navbar = document.getElementById('top-navbar');
+    const navItems = document.querySelectorAll('.nav-link-item');
+    const navActive = document.querySelector('.nav-link-active');
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+
+    function updateNavbar() {
+      if (window.scrollY > 60) {
+        navbar.classList.remove('bg-transparent', 'text-on-primary');
+        navbar.classList.add('bg-surface', 'text-primary', 'border-b', 'border-outline-variant');
+        navItems.forEach(el => {
+          el.classList.remove('text-on-primary/90');
+          el.classList.add('text-on-surface-variant');
+        });
+        if (navActive) {
+          navActive.classList.remove('text-secondary-fixed-dim', 'border-secondary-fixed-dim');
+          navActive.classList.add('text-primary', 'border-secondary');
+        }
+        if (mobileBtn) {
+          mobileBtn.classList.remove('text-on-primary', 'border-on-primary/30');
+          mobileBtn.classList.add('text-primary', 'border-outline-variant');
+        }
+      } else {
+        navbar.classList.add('bg-transparent', 'text-on-primary');
+        navbar.classList.remove('bg-surface', 'text-primary', 'border-b', 'border-outline-variant');
+        navItems.forEach(el => {
+          el.classList.add('text-on-primary/90');
+          el.classList.remove('text-on-surface-variant');
+        });
+        if (navActive) {
+          navActive.classList.add('text-secondary-fixed-dim', 'border-secondary-fixed-dim');
+          navActive.classList.remove('text-primary', 'border-secondary');
+        }
+        if (mobileBtn) {
+          mobileBtn.classList.add('text-on-primary', 'border-on-primary/30');
+          mobileBtn.classList.remove('text-primary', 'border-outline-variant');
+        }
+      }
+    }
+
+    window.addEventListener('scroll', updateNavbar);
+
+    // Mobile drawer toggle
+    const mobileDrawer = document.getElementById('mobile-drawer');
+    if (mobileBtn && mobileDrawer) {
+      mobileBtn.addEventListener('click', () => {
+        mobileDrawer.classList.toggle('hidden');
+      });
+    }
+
+    // Menu data & interactive tabs
+    const menuData = {
+      starters: [
+        { name: 'Crispy Calamari Rings (Sample)', price: 'LKR 1,850', desc: 'Lightly battered southern coast calamari served with spiced lime aioli.', tag: 'Seafood' },
+        { name: 'Ceylon Spiced Bruschetta (Sample)', price: 'LKR 1,250', desc: 'Toasted artisan bread topped with heirloom tomatoes, basil, and roasted garlic.', tag: 'Vegetarian' },
+        { name: 'Dutchman’s Chicken Wings (Sample)', price: 'LKR 1,650', desc: 'Glazed in tamarind, chilli, and honey with toasted sesame.', tag: 'Spicy' },
+        { name: 'Cream of Roasted Pumpkin (Sample)', price: 'LKR 1,100', desc: 'Velvety local pumpkin soup finished with coconut cream and herb croutons.', tag: 'Gluten-Free' }
+      ],
+      mains: [
+        { name: 'Herb-Crusted Chicken Breast (Sample)', price: 'LKR 2,950', desc: 'Pan-seared chicken with garlic mash, seasonal greens, and peppercorn jus.', tag: 'Chef’s Pick' },
+        { name: 'Slow-Braised Beef Medallions (Sample)', price: 'LKR 4,200', desc: 'Tender beef served with roasted baby potatoes and red wine reduction.', tag: 'Signature' }
+      ],
+      srilankan: [
+        { name: 'Matara Clay-Pot Fish Curry (Sample)', price: 'LKR 2,650', desc: 'Traditional southern ambul thiyal style curry with steamed red rice and pol sambol.', tag: 'Spicy' },
+        { name: 'Heritage Rice & Curry Feast (Sample)', price: 'LKR 2,400', desc: 'Fragrant samba rice accompanied by five seasonal curries and crispy papadam.', tag: 'Local Classic' }
+      ],
+      seafood: [
+        { name: 'Grilled Jumbo Prawns (Sample)', price: 'LKR 3,950', desc: 'Garlic-butter marinated coastal prawns with lemon herb rice and garden salad.', tag: 'Gluten-Free' },
+        { name: 'Catch of the Day Fillet (Sample)', price: 'LKR 3,400', desc: 'Freshly caught seer fish grilled with Sri Lankan spices and tropical salsa.', tag: 'Fresh Catch' }
+      ],
+      pasta: [
+        { name: 'Wood-Fired Margherita (Sample)', price: 'LKR 2,200', desc: 'Hand-stretched dough, San Marzano tomato sauce, fresh mozzarella, and basil.', tag: 'Vegetarian' },
+        { name: 'Creamy Seafood Linguine (Sample)', price: 'LKR 3,150', desc: 'Prawns, calamari, and mussels tossed in white wine garlic cream sauce.', tag: 'Popular' }
+      ],
+      desserts: [
+        { name: 'Watalappan Crème Brûlée (Sample)', price: 'LKR 1,150', desc: 'Jaggery-spiced coconut custard with a crisp caramelized sugar crust.', tag: 'Signature' },
+        { name: 'Warm Chocolate Fondant (Sample)', price: 'LKR 1,350', desc: 'Molten dark chocolate cake served with vanilla bean ice cream.', tag: 'Vegetarian' }
+      ],
+      beverages: [
+        { name: 'Ceylon Iced Tea Cooler (Sample)', price: 'LKR 750', desc: 'Single-estate Matara black tea infused with passionfruit and mint.', tag: 'Refreshing' },
+        { name: 'King Coconut & Lime Fizz (Sample)', price: 'LKR 650', desc: 'Chilled thambili water with fresh local lime and crushed ice.', tag: 'Natural' }
+      ]
+    };
+
+    const menuGrid = document.getElementById('menu-items-grid');
+    const menuTabs = document.querySelectorAll('.menu-tab');
+
+    function renderMenu(category) {
+      const items = menuData[category] || [];
+      menuGrid.innerHTML = items.map(item => `
+        <div class="pb-5 border-b border-outline-variant flex flex-col gap-2">
+          <div class="flex items-baseline justify-between gap-4">
+            <h3 class="font-headline-sm text-headline-sm text-primary">${item.name}</h3>
+            <span class="font-label-lg text-label-lg text-secondary shrink-0">${item.price}</span>
+          </div>
+          <p class="font-body-sm text-body-sm text-on-surface-variant">${item.desc}</p>
+          <div>
+            <span class="inline-block px-2.5 py-0.5 rounded border border-outline-variant font-label-sm text-label-sm text-on-surface-variant">${item.tag}</span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    menuTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        menuTabs.forEach(t => {
+          t.classList.remove('bg-primary-container', 'text-on-primary', 'border-primary-container');
+          t.classList.add('bg-surface', 'text-on-surface-variant', 'border-outline-variant');
+        });
+        tab.classList.add('bg-primary-container', 'text-on-primary', 'border-primary-container');
+        tab.classList.remove('bg-surface', 'text-on-surface-variant', 'border-outline-variant');
+        renderMenu(tab.dataset.category);
+      });
+    });
+
+    // Initial render
+    renderMenu('starters');
+  </script>
+</body></html>
